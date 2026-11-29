@@ -613,5 +613,20 @@
     "market_price_date": null,
     "source_id": "llmd-20261123-glm52-sglang-hicache",
     "notes": "Named in the llm-d GLM-5.2 post as NVIDIA H200 GPUs, 8 per GKE A3 Ultra node with ConnectX-7 RoCE; the post says an H200 exposes 140.4 GiB of HBM. Bandwidth, TFLOPS, TDP and price were not printed, so those fields are empty."
+  },
+  {
+    "hardware_id": "amd-radeon-rx-7900-xtx",
+    "name": "AMD Radeon RX 7900 XTX",
+    "vendor": "AMD",
+    "memory_gb": null,
+    "bandwidth_gb_s": null,
+    "dense_bf16_fp16_tflops": null,
+    "fp4_tflops": null,
+    "tdp_w": null,
+    "launch_price_usd": null,
+    "market_price_usd": null,
+    "market_price_date": null,
+    "source_id": "x-mattngaw-20261129-7900xtx-inkling-resin",
+    "notes": "Named in the source post as a 7900 XTX. Memory, bandwidth, power and price were not printed there, so those fields are empty."
   }
 ]
