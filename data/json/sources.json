@@ -2242,5 +2242,104 @@
     "date_accessed": "2026-11-29",
     "source_type": "post",
     "notes": "Posted 2026-11-29T06:16:31Z. Bespoke personal engine built with the resin project, custom fused kernels, no speculative decoding, greedy sampling. Starting context given as about 500 tokens and 49K (approximate, not stored as counts). Author says llama.cpp hits about 60 tok/s (approximate, not stored)."
+  },
+  {
+    "source_id": "x-buildingmatteo-20261130-5090-inkling-goethe-vs-sglang-vllm-llamacpp",
+    "title": "Inkling-2-Mini on one RTX 5090: Goethe kernels vs SGLang, vLLM and llama.cpp, decode at B=1 and B=8, temperature 0.7 and 1.0 (X article)",
+    "url": "https://x.com/buildingmatteo/status/2127242176354791466",
+    "author": "buildingmatteo",
+    "publisher": "X",
+    "date_published": "2026-11-30",
+    "date_accessed": "2026-11-30",
+    "source_type": "post",
+    "notes": "Posted 2026-11-30T03:23:51Z with the X article https://x.com/i/article/2127240173054529536 (Making the Inkling model fly on a RTX5090), written by the Goethe developers (https://github.com/meshapplied/goethe). Table 1: decode tok/s, mean over seeds, 1,024 generated tokens, top-p 1, sustained clocks, each engine with its best speculative setup and the model own drafter. Versions: goethe-engine 0.3.13, SGLang commit 4817721, vLLM 0.34.0rc1.dev (inkling2-mini branch), llama.cpp build 115deee, model revision ed40e7da, driver 580.178.04, CUDA 12.8. SGLang and vLLM capped at 16K context, Goethe at 256K. Measured VRAM bandwidth 1,674 GB/s; author bandwidth cap for plain decode near 299 tok/s (5.5 GB read per token). First-token ranges (Goethe 14-16 ms, vLLM 23-29, SGLang 69-74, llama.cpp 141-159 at B=1) and peak memory (Goethe 30.5 GB, vLLM 27.5 GB) are not stored as columns."
+  },
+  {
+    "source_id": "x-brandonmusicky-20261129-glm53flash-exl3-flare-pro6000-tp4-tp2",
+    "title": "GLM-5.3-Flash at 2.375 bpw EXL3 with QEC and MXFP8 DFlash2 on 4x and 2x RTX PRO 6000 Blackwell (Flare packages): decode C1 to C32, cold prefill, KV capacity",
+    "url": "https://x.com/BrandonMusicKy/status/2127070344296972635",
+    "author": "BrandonMusicKy",
+    "publisher": "X",
+    "date_published": "2026-11-29",
+    "date_accessed": "2026-11-30",
+    "source_type": "post",
+    "notes": "Posted 2026-11-29T16:01:03Z by the package author (the same text was reposted at https://x.com/BrandonMusicKy/status/2127070958338929057). Signed native Rust Flare packages (Hyperflare) for gb202 (TP4) and gb202-tp2. 2.375 bpw payload / 2.417 bpw stored, per-expert ShapleyMCG allocation, QEC v2 recovery, bundled MXFP8 DFlash2 drafter (7 draft tokens per round). TP4 rig: 2x 300 W Max-Q + 2x 450 W Workstation cards; TP2 rig: 2x Workstation at 600 W (power caps, not measured power). GPU KV cache 36.2M tokens (214.5 GiB) on TP4 and 10.38M tokens (66.0 GiB) on TP2, rounded figures kept here, not as token counts. KLD 0.0457 nats and other fidelity figures not stored."
+  },
+  {
+    "source_id": "x-buta-no-rakuen-20261128-pro6000maxq-inkling-strata-0171",
+    "title": "Inkling 2 Mini on an RTX PRO 6000 Blackwell Max-Q with Strata NVIDIA engine 0.1.70 vs 0.1.71, prefix cache off: prefill 4K/240K and decode 128K/240K for IQ3_S, SQ-20 v2 and UD-Q4_K_XL",
+    "url": "https://x.com/BUTA_no_rakuen/status/2126810366491726167",
+    "author": "BUTA_no_rakuen",
+    "publisher": "X",
+    "date_published": "2026-11-28",
+    "date_accessed": "2026-11-30",
+    "source_type": "post",
+    "notes": "Posted 2026-11-28T22:48:00Z (Japanese), quoting the author earlier post https://x.com/BUTA_no_rakuen/status/2126565790891888975. Max-Q 96 GB / 300 W, 1 user, prefix cache fully off, DFlash 2 on. Prompt sizes given as 4K, 128K, 240K (exact counts not printed). Percent changes not stored."
+  },
+  {
+    "source_id": "x-pranjal-20261128-m3ultra-inkling-omlx-084",
+    "title": "Inkling 2 Mini 4-bit on a Mac Studio M3 Ultra: oMLX 0.8.3 vs 0.8.4 decode at 1 and 8 chats, decode after 128K, 128K first token",
+    "url": "https://x.com/_Pranjal/status/2126812790124093500",
+    "author": "_Pranjal",
+    "publisher": "X",
+    "date_published": "2026-11-28",
+    "date_accessed": "2026-11-30",
+    "source_type": "post",
+    "notes": "Posted 2026-11-28T22:57:38Z; setup in https://x.com/_Pranjal/status/2126751978445517116 (4-bit build with its built-in draft head on, low reasoning effort, whole Studio offline). Thinking on, temperature 0.7, 400 forced tokens, median of 3 runs. Exact 4-bit format and Mac memory size not printed. Prefill gains given only as percentages (+15 percent at 2K, +9 percent at 128K), not stored."
+  },
+  {
+    "source_id": "x-casualjoker-20261130-m5max-inkling-dynamo-vs-mlx-engines",
+    "title": "Inkling-2-Mini on an Apple M5 Max 128 GB: Dynamo (C++20 + Metal 4) vs MTPLX, oMLX, mlx-serve and llama.cpp, GSM8K-25 decode with TTFT and c=16 aggregate",
+    "url": "https://x.com/casual_joker/status/2127211621898436740",
+    "author": "casual_joker",
+    "publisher": "X",
+    "date_published": "2026-11-30",
+    "date_accessed": "2026-11-30",
+    "source_type": "post",
+    "notes": "Posted 2026-11-30T01:22:26Z by the Dynamo author (open-sourced, MIT). Same-day runs on 2026-11-29, same M5 Max (18-core CPU, 40-core GPU, 128 GB), 64K BF16 KV, 45 s cooldowns, all 96.0 percent on GSM8K-25. Cold HTTP prefill given as a range (2,125-2,366 tok/s) and the 128 to 16K sweep, 64K compressed-KV decode and native-bench figures are not stored (range or tier not tied to a row). Mac model (Studio or MacBook Pro) not stated."
+  },
+  {
+    "source_id": "x-pnll1991-20261128-3090-inkling-maya-vs-strata",
+    "title": "Inkling 2 Mini on one RTX 3090: Project Maya v1.1.84 (Maya-L NVFP4) vs Strata CUDA 0.1.71 (SQ-20), FP8 KV, JSON/code/prose decode and 55K prefill and deep decode",
+    "url": "https://x.com/pnll1991/status/2126781664923677125",
+    "author": "pnll1991",
+    "publisher": "X",
+    "date_published": "2026-11-28",
+    "date_accessed": "2026-11-30",
+    "source_type": "post",
+    "notes": "Posted 2026-11-28T20:53:57Z; full config in the reply https://x.com/pnll1991/status/2126781760440549553. RTX 3090 with gpu_unlock v2.0.0, 310 W power limit (a cap, not measured power), PCIe Gen3 x16, Ryzen 5 3600. Maya: Inkling-2-Mini-Maya-L-NVFP4.gguf (17.6 GB) + dspark-Inkling-2-Mini-Q8_0.gguf drafter, IK2_KV=fp8. Strata: Inkling-2-Mini-SQ-20.strata (19.35 GB) + DFlash2-mix drafter, --kv fp8. Both --max-context 131072, streaming OpenAI chat completions, temperature 0, reasoning none, single stream. VRAM 21.4 vs 22.2 GiB not stored. Strata at default FP16 KV dropped to 39.1 tok/s at 55K (host-RAM spill), not stored as a row."
+  },
+  {
+    "source_id": "x-cnsiva-20261129-spark-flashnext-fp4-512k",
+    "title": "Qwen3.8-Flash-Next-FP4 on one DGX Spark with vLLM 0.34.0rc1: 524K context scale test, prefill at 513,698 tokens, 8-request admission",
+    "url": "https://x.com/cn_siva/status/2127109846541729955",
+    "author": "cn_siva",
+    "publisher": "X",
+    "date_published": "2026-11-29",
+    "date_accessed": "2026-11-30",
+    "source_type": "post",
+    "notes": "Posted 2026-11-29T18:38:01Z. FP8 KV cache, 524,288-token context, 2,000,796-token KV pool (~33.5 GB). Single stream, cold cache, isolated run. Prefill 2,714-2,974 tok/s from 4K to 256K and decode 46-57 tok/s are ranges and not stored. Recall 8/8 not stored."
+  },
+  {
+    "source_id": "x-phyrexia-20261128-2x3090-inkling-w4a16-vllm",
+    "title": "Inkling 2 Mini W4A16 with DFlash2 on two RTX 3090 with native vLLM: single request decode and 32K first token",
+    "url": "https://x.com/phyrexia/status/2126586957576671312",
+    "author": "phyrexia",
+    "publisher": "X",
+    "date_published": "2026-11-28",
+    "date_accessed": "2026-11-30",
+    "source_type": "post",
+    "notes": "Posted 2026-11-28T08:00:15Z (Spanish), first published recipe, based on tonyd2wild work. 458K tokens of context per request. Figures given as about (unos, ~) for 4, 6 and 8 concurrent requests (464, 580, 676 tok/s) and 8K prefill (~4,540 tok/s) are approximate and not stored."
+  },
+  {
+    "source_id": "gh-llamacpp-33270",
+    "title": "llama.cpp issue 33270: Inkling-2-Mini AD-IQ3_S on an AMD Radeon RX 9070 XT with Vulkan b12651, MoE decode at about 25 percent of memory bandwidth",
+    "url": "https://github.com/ggml-org/llama.cpp/issues/33270",
+    "author": "lucad87",
+    "publisher": "GitHub",
+    "date_published": "2026-11-28",
+    "date_accessed": "2026-11-30",
+    "source_type": "post",
+    "notes": "Opened 2026-11-28T22:39:49Z. Windows 11, Adrenalin 32.0.31041.1004, llama-b12651-bin-win-vulkan-x64 (commit f5e6915c2), all layers and experts on GPU (--n-cpu-moe 0), -fa on, q8_0 K and V, -c 32768, temperature 1.0. The 8192-token prompt processing row (867 tok/s) used a Q4_K_M file with 6 layers on CPU and is not stored. GPU engine utilization 92.4 percent and VRAM 15.1 of 15.9 GiB at 64K not stored. Author roofline estimate (~260-280 tok/s) is a calculation, not stored."
   }
 ]
