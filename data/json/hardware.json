@@ -628,5 +628,20 @@
     "market_price_date": null,
     "source_id": "x-mattngaw-20261129-7900xtx-inkling-resin",
     "notes": "Named in the source post as a 7900 XTX. Memory, bandwidth, power and price were not printed there, so those fields are empty."
+  },
+  {
+    "hardware_id": "amd-radeon-rx-9070-xt",
+    "name": "AMD Radeon RX 9070 XT",
+    "vendor": "AMD",
+    "memory_gb": 16,
+    "bandwidth_gb_s": null,
+    "dense_bf16_fp16_tflops": null,
+    "fp4_tflops": null,
+    "tdp_w": null,
+    "launch_price_usd": null,
+    "market_price_usd": null,
+    "market_price_date": null,
+    "source_id": "gh-llamacpp-33270",
+    "notes": "Named in the cited issue as RDNA4 gfx1201, 16 GB. The author gives bandwidth only as about 640 GB/s, so bandwidth_gb_s is empty; TFLOPS, power and price were not printed there."
   }
 ]
