@@ -498,5 +498,15 @@
     "license": "MIT",
     "source_id": "x-pratikg-20261126-aion-m5pro",
     "notes": "From the pratikg post: Microsoft Windows Applied Sciences Group, 2.3B, released under the MIT license. Architecture and active parameters not stated there."
+  },
+  {
+    "model_id": "ripple-65b-preview",
+    "name": "Ripple-65B-Preview",
+    "params_total_b": 65,
+    "params_active_b": 65,
+    "architecture": "dense",
+    "license": "Apache-2.0",
+    "source_id": "x-joeldeteves-20261130-2xa6000-ripple65b-vllm-dflash2",
+    "notes": "Ricursive Intelligence Ripple-65B Preview (https://huggingface.co/ricursiveAI/Ripple-65B-Preview): the model card describes a 65B dense Transformer with 1Mi context, license apache-2.0. Measured here through the RedHatAI NVFP4/FP8 checkpoint named in the cited post."
   }
 ]

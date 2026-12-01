@@ -2341,5 +2341,126 @@
     "date_accessed": "2026-11-30",
     "source_type": "post",
     "notes": "Opened 2026-11-28T22:39:49Z. Windows 11, Adrenalin 32.0.31041.1004, llama-b12651-bin-win-vulkan-x64 (commit f5e6915c2), all layers and experts on GPU (--n-cpu-moe 0), -fa on, q8_0 K and V, -c 32768, temperature 1.0. The 8192-token prompt processing row (867 tok/s) used a Q4_K_M file with 6 layers on CPU and is not stored. GPU engine utilization 92.4 percent and VRAM 15.1 of 15.9 GiB at 64K not stored. Author roofline estimate (~260-280 tok/s) is a calculation, not stored."
+  },
+  {
+    "source_id": "gh-imryanpurdy-20261129-4xb70-qwen38-flash-next-tensorfold",
+    "title": "Qwen3.8-Flash-Next on 4x Intel Arc Pro B70 with a Level Zero port of TensorFold: 1 to 16 concurrent streams, cold prefill and decode at 31,627 / 127,956 / 249,731 tokens",
+    "url": "https://github.com/imryanpurdy/Qwen3.8-Flash-Next-4x-Intel-B70s-Tensorfold",
+    "author": "imryanpurdy",
+    "publisher": "GitHub",
+    "date_published": "2026-11-29",
+    "date_accessed": "2026-12-01",
+    "source_type": "benchmark",
+    "notes": "Repository README read at commit e32f459 (2026-11-29T19:50:46Z), announced on X in https://x.com/realryanpurdy/status/2127173400636314071. 4x Arc Pro B70 32 GB on PCIe 4.0 x16, 32-core Threadripper, 128 GB RAM; TP4 (128 of 512 experts per card), MTP drafting with adaptive depth up to 11, shared KV pool of about 548K tokens (approximate, not stored), 26.8 GiB PLE table in pinned host RAM. Greedy chats, thinking off, 256 tokens per reply for the concurrency table; long prompts with 1,024 greedy tokens after each, medians of 2 runs. Engine version is the pinned engine submodule (no release number)."
+  },
+  {
+    "source_id": "x-realryanpurdy-20261129-4xb70-qwen38-flash-next",
+    "title": "Qwen3.8 Flash Next on 4x Intel B70 (TensorFold port): prose C1 and C16 decode and short-prompt TTFT",
+    "url": "https://x.com/realryanpurdy/status/2127173400636314071",
+    "author": "realryanpurdy",
+    "publisher": "X",
+    "date_published": "2026-11-29",
+    "date_accessed": "2026-12-01",
+    "source_type": "post",
+    "notes": "Posted 2026-11-29T22:50:34Z, links the GitHub repository (stored separately). Long-context figures in the post repeat the README table and are stored from the README only. 93.9 percent sparkDash quality not stored."
+  },
+  {
+    "source_id": "gh-lollipopkit-vllm-gaudi2-20261126-hl225",
+    "title": "vllm-gaudi2: vLLM plugin for one Intel Gaudi2 HL-225 capped at 350 W, Inkling 2 Mini FP8 and Qwen3.8-27B FP8 decode by concurrency, vs upstream vllm-gaudi",
+    "url": "https://github.com/lollipopkit/vllm-gaudi2",
+    "author": "lollipopkit",
+    "publisher": "GitHub",
+    "date_published": "2026-11-26",
+    "date_accessed": "2026-12-01",
+    "source_type": "benchmark",
+    "notes": "README read at commit a86ca29 (2026-11-26T04:51:30Z), announced on X in https://x.com/lollipopkit/status/2127427829780676688 (2026-11-30). Single HL-225 PCIe Gen3 x16, hard-capped at 350 W (stock TDP 600 W; a cap, not measured power), Ubuntu 24.04, SynapseAI 1.24.2, PyTorch 2.13+hpu, vLLM v0.34.0. Ranges in the README (Inkling offline c=1 133.4-133.5, c=8 diverse 430.2-436.6, Qwen c=8 265-268) are not stored. Serve output throughputs are whole-run and kept in notes, not as decode. LiquidAI LFM3 rows not stored (model not tracked)."
+  },
+  {
+    "source_id": "x-jc1da-20261130-a100-inkling-2-mini-adamant",
+    "title": "Inkling 2 Mini on a single A100 with the Adamant fork (NVFP4-MX8 pack): short-prompt decode at 1/2/4/8 users with TTFT, 15.5K-token prompts at c=1 and c=8",
+    "url": "https://x.com/__jc1da__/status/2127307299379122425",
+    "author": "__jc1da__",
+    "publisher": "X",
+    "date_published": "2026-11-30",
+    "date_accessed": "2026-12-01",
+    "source_type": "post",
+    "notes": "Thread by the Adamant fork author: opener https://x.com/__jc1da__/status/2127307121423155242 (approximate headline figures, not stored), this short-prompt post (2026-11-30T07:42:38Z) and the long-prompt reply https://x.com/__jc1da__/status/2127307404148674648 (FP16 KV). The opener links the guide https://github.com/JC1DA/adamant/blob/inkling2-ampere/docs/models/inkling2-ampere.md, which names the pack Inkling-2-Mini-NVFP4-MX8.basalt and gives its reference setup as A100 80 GB PCIe at a 300 W limit; the posts themselves only say one A100. Speculative setting for these runs not stated in the posts (guide default --spec 8). Per-user ~82 tok/s at c=8 and ~8.4K prefill are approximate and not stored."
+  },
+  {
+    "source_id": "x-joeldeteves-20261130-2xa6000-ripple65b-vllm-dflash2",
+    "title": "Ripple-65B-Preview (RedHatAI NVFP4 MLP + FP8 attention) on 2x RTX A6000, vLLM nightly TP2 with DFlash2: c=1 and c=4 decode, TTFT, KV pool",
+    "url": "https://x.com/JoelDeTeves/status/2127280692786765983",
+    "author": "JoelDeTeves",
+    "publisher": "X",
+    "date_published": "2026-11-30",
+    "date_accessed": "2026-12-01",
+    "source_type": "post",
+    "notes": "Posted 2026-11-30T05:56:54Z. RedHatAI/Ripple-65B-Preview-NVFP4 (GPTQ NVFP4 MLPs via Marlin W4A16, FP8 attention via HummingFP8 W8A16), BF16 activations, BF16 KV cache, official DFlash2 drafter ricursiveAI/Ripple-65B-Preview-DFlash2 with k=7. Flags: TP2, NCCL_P2P_DISABLE=1, custom all-reduce off, max-model-len 262144, max-num-batched-tokens 8192, gpu-memory-utilization 0.92, prefix caching on. nvidia-smi 42,312 / 49,140 MiB per GPU. DFlash2 mean acceptance length 5.72-6.85 tokens per step (range, not stored). Rounded headline 120+/240+ not stored separately."
+  },
+  {
+    "source_id": "x-itsmeajaykv-20261130-rtxpro5000-ling32air-maya",
+    "title": "Ling-3.2-air M (aj9o9 GGUF) on a rented RTX PRO 5000 72GB with Project Maya: prefill and decode from 8K to 256K context",
+    "url": "https://x.com/ItsmeAjayKV/status/2127336677798813733",
+    "author": "ItsmeAjayKV",
+    "publisher": "X",
+    "date_published": "2026-11-30",
+    "date_accessed": "2026-12-01",
+    "source_type": "post",
+    "notes": "Posted 2026-11-30T09:39:22Z by the quant author (https://huggingface.co/aj9o9/Ling-3.2-air-GGUF, M tier). Entirely in VRAM, context 262,144, q8 KV cache, MTP drafting, greedy, thinking off, 256-token answers, fresh prompt each run, median of 2-3 runs. Context depths given as 8K and 256K (exact counts not printed except the 255,278-token prompt). Maya version not printed."
+  },
+  {
+    "source_id": "gh-llamacpp-33341",
+    "title": "llama.cpp issue 33341: Vulkan --split-mode tensor prefill drops to 67 t/s on Qwen3.8-27B Q8_0 with dual Intel Arc Pro B70 (llama-bench pp512/pp2048/tg128, Vulkan none/layer/tensor and SYCL tensor)",
+    "url": "https://github.com/ggml-org/llama.cpp/issues/33341",
+    "author": "KeganHollern",
+    "publisher": "GitHub",
+    "date_published": "2026-11-30",
+    "date_accessed": "2026-12-01",
+    "source_type": "benchmark",
+    "notes": "Opened 2026-11-30T02:06:18Z. 2x Intel Arc Pro B70 (BMG G31) on PCIe Gen4 x8 each, 32 GiB ReBAR, Ubuntu Server 26.10, Linux 7.3.0-11, Mesa 26.2.4 ANV. llama.cpp commit 5757767, llama-bench -ngl 999 -b 2048 -ub 512, f16 K/V, -r 3. Means stored; the +/- spreads are not."
+  },
+  {
+    "source_id": "gh-vllm-70721",
+    "title": "vLLM PR 70721: Inkling 2 XPU support, measured on one Intel Arc Pro B70 (prefill at 2K and 3.8K, B=16 raw decode)",
+    "url": "https://github.com/vllm-project/vllm/pull/70721",
+    "author": "riceharvest",
+    "publisher": "GitHub",
+    "date_published": "2026-11-30",
+    "date_accessed": "2026-12-01",
+    "source_type": "benchmark",
+    "notes": "Opened 2026-11-30T03:13:20Z (open, not merged when read). Official unmodified Inkling-2-Mini checkpoint, FULL XPU graph capture, with vllm-xpu-kernels#735 CUTLASS Xe2 NVFP4 grouped GEMM. B70 bmg-g31 32 GB at stock 180 W. DSpark K=7 decode given as a range (72.1-93.4 tok/s), not stored."
+  },
+  {
+    "source_id": "x-millitou-20261201-a40-llamacpp-q4km",
+    "title": "Inkling-2-Mini-Unbound-v3 and gemma-4-31B heretic v2 at Q4_K_M on a rented NVIDIA A40 with official CUDA llama.cpp: generation and first-run prompt speed",
+    "url": "https://x.com/millitou/status/2127670694704283756",
+    "author": "millitou",
+    "publisher": "X",
+    "date_published": "2026-12-01",
+    "date_accessed": "2026-12-01",
+    "source_type": "post",
+    "notes": "Posted 2026-12-01T07:46:38Z; files listed in the reply https://x.com/millitou/status/2127671112326938936 (Inkling-2-Mini-Unbound-v3-Q4_K_M.gguf from nokeepai/Inkling-2-Mini-Unbound-GGUF). Fine-tunes stored under their base model ids. A40 run used a much larger context and four slots; prompt speed is the first uncached run. Mini-PC rows not stored (device not identified); Scarlett-Opus rows not stored (base model not identified). llama.cpp build and prompt lengths not printed."
+  },
+  {
+    "source_id": "x-pranjal-20261129-m3ultra-flashnext-tfq3-concurrency",
+    "title": "Qwen3.8-Flash-Next TFQ3 on a Mac Studio M3 Ultra with TensorFold 1.3.6: one code chat and 2/4/8 concurrent chats",
+    "url": "https://x.com/_Pranjal/status/2127155222493716523",
+    "author": "_Pranjal",
+    "publisher": "X",
+    "date_published": "2026-11-29",
+    "date_accessed": "2026-12-01",
+    "source_type": "post",
+    "notes": "Posted 2026-11-29T21:38:20Z. Both engines use a draft head; TensorFold drafter accepts 3.74 tokens per round on a single code chat, 1.1-2.1 batched. Peak memory 98 GB (TFQ3) vs 104 GB (oMLX). Production oMLX 0.8.4 rows not stored (its quantization is not printed); reading speed given only as ranges."
+  },
+  {
+    "source_id": "x-pranjal-20261130-m3ultra-flashnext-tfq3-longprompt",
+    "title": "Qwen3.8-Flash-Next TFQ3 (TensorFold) on a Mac Studio M3 Ultra: decode after 2K, 11K, 32K and 64K prompts and 64K first-token wait",
+    "url": "https://x.com/_Pranjal/status/2127246598224928845",
+    "author": "_Pranjal",
+    "publisher": "X",
+    "date_published": "2026-11-30",
+    "date_accessed": "2026-12-01",
+    "source_type": "post",
+    "notes": "Posted 2026-11-30T03:41:26Z. One request at a time. TensorFold version not restated in this post. Production oMLX rows not stored (quantization not printed)."
   }
 ]
