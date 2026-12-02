@@ -2462,5 +2462,104 @@
     "date_accessed": "2026-12-01",
     "source_type": "post",
     "notes": "Posted 2026-11-30T03:41:26Z. One request at a time. TensorFold version not restated in this post. Production oMLX rows not stored (quantization not printed)."
+  },
+  {
+    "source_id": "vllm-blog-20261201-amazon-ergo",
+    "title": "Day 0 support for Amazon Ergo on vLLM: SPEED-Bench on 8x B300 (MXFP4, TP8 EP8) with and without DSpark",
+    "url": "https://vllm.ai/blog/2026-12-01-amazon-ergo",
+    "author": "vLLM project",
+    "publisher": "vLLM Blog",
+    "date_published": "2026-12-01",
+    "date_accessed": "2026-12-02",
+    "source_type": "vendor",
+    "notes": "Engine project blog post dated December 1, 2026 (contributors from Inferact and Amazon). Announced on X in https://x.com/vllm_project/status/2127911588242002049, whose AgentX figures (35.6K tok/s/GPU at 41 TPS at concurrency 64, 137 TPS at concurrency 1) are not stored because the post does not say whether the per-GPU figure counts input tokens. Model figures (1,105.6B total, about 55B active, MXFP4 626 GB) come from this post."
+  },
+  {
+    "source_id": "gh-tobi-dgx-station-autoresearch-20261201",
+    "title": "dgx-station-autoresearch: ds serve vs vLLM for DeepSeek-V4.1-Flash-1017 on one DGX Station GB300 (agentic coding benchmark, MMLU-Pro C=4)",
+    "url": "https://github.com/tobi/dgx-station-autoresearch",
+    "author": "tobi",
+    "publisher": "GitHub",
+    "date_published": "2026-12-01",
+    "date_accessed": "2026-12-02",
+    "source_type": "benchmark",
+    "notes": "README \"Measured Performance\" table read at commit 2e01bff (2026-12-01T22:46:58Z). Announced on X in https://x.com/tobi/status/2127894467030253948. Native MXFP4/FP8/BF16 weights, 1,048,576 context, probabilistic DSpark-5, thinking=low, temperature 0.6, top_p 0.95; Pi SDK + just-bash agentic coding benchmark, 15k to 53k context, 20 to 28 turns. ds serve at da59dae, vLLM at main 69d27bf80. ds serve ranges (decode 383.9-434.1, warm TTFT p50 132-172 ms, cold prefill 21,468-22,834) are not stored."
+  },
+  {
+    "source_id": "gh-lesilva-qwen38-flashnext-nvfp4-kv-20261130",
+    "title": "qwen38-flashnext-nvfp4-kv: NVFP4 KV cache and decode/prefill patches for Qwen3.8 Flash-Next on SGLang (Pennyroyal 3.1.5), one RTX PRO 6000 at 350 W",
+    "url": "https://github.com/Lesilva/qwen38-flashnext-nvfp4-kv",
+    "author": "Lesilva",
+    "publisher": "GitHub",
+    "date_published": "2026-11-30",
+    "date_accessed": "2026-12-02",
+    "source_type": "benchmark",
+    "notes": "README Status section read on 2026-12-02 (repository pushed 2026-11-30T18:58:55Z). Linked from https://x.com/wei_wang/status/2127408810012864970. Percent deltas, geomeans and ranges (C1 short 351-354 tok/s) are not stored."
+  },
+  {
+    "source_id": "x-weiwang-20261130-pro6000-flashnext-long-ttft",
+    "title": "Qwen3.8 Flash-Next on one RTX PRO 6000 (512K context, NVFP4 KV pool, 16 streams): long-context TTFT after the 2026-11-29 patches",
+    "url": "https://x.com/wei_wang/status/2127408810012864970",
+    "author": "wei_wang",
+    "publisher": "X",
+    "date_published": "2026-11-30",
+    "date_accessed": "2026-12-02",
+    "source_type": "post",
+    "notes": "Posted 2026-11-30T14:26:00Z in Chinese, links https://github.com/Lesilva/qwen38-flashnext-nvfp4-kv (stored separately). Approximate single-stream rates (~279 and ~254 tok/s) are not stored."
+  },
+  {
+    "source_id": "x-basecampbernie-20261202-780m-inkling2mini",
+    "title": "Inkling 2 Mini on a 65 W Minisforum UM790 Pro (Radeon 780M iGPU) with a custom ROCm 7.1.5 llama.cpp fork",
+    "url": "https://x.com/basecampbernie/status/2128010971843277247",
+    "author": "basecampbernie",
+    "publisher": "X",
+    "date_published": "2026-12-02",
+    "date_accessed": "2026-12-02",
+    "source_type": "post",
+    "notes": "Posted 2026-12-02T06:18:46Z with a reply https://x.com/basecampbernie/status/2128010975144288682 giving the fixes, the quant (Makdok h6-lbf16-UD-Q4_K_M, 16.44 GB, 3.78 GB active per token) and kernel-level figures. Price ranges, historical runs of other models and the B=8 verify figures are not stored."
+  },
+  {
+    "source_id": "bogdanvarlamov-strix-halo-inkling2mini-q8",
+    "title": "Inkling 2 Mini Q8_0 on Strix Halo: Benchmarks (llama.cpp b12816, Vulkan and ROCm)",
+    "url": "https://www.bogdanvarlamov.com/guides/strix-halo/inkling-2-mini-q8/",
+    "author": "bogdanvarlamov.com",
+    "publisher": "BogdanVarlamov.com",
+    "date_published": null,
+    "date_accessed": "2026-12-02",
+    "source_type": "benchmark",
+    "notes": "Page undated; it states the tests ran 2026-11-21 to 2026-11-27. AMD Ryzen AI Max+ 395 (Radeon 8060S, gfx1151), 128 GB unified memory, Windows, official llama.cpp b12816 binaries (Vulkan; ROCm with rocm-sdk-libraries 7.14.1). The context-depth table does not name its backend and is not stored; server timings are kept out as well."
+  },
+  {
+    "source_id": "gh-llamacpp-discussion-33057",
+    "title": "Inkling 2 Mini on RX 6900 XT (RDNA2, Vulkan, no coopmat): 45 to 57 t/s, and what did not help",
+    "url": "https://github.com/ggml-org/llama.cpp/discussions/33057",
+    "author": "Clarck1",
+    "publisher": "GitHub",
+    "date_published": "2026-11-25",
+    "date_accessed": "2026-12-02",
+    "source_type": "benchmark",
+    "notes": "RX 6900 XT 16 GB, RADV NAVI21, Mesa 25.2.8, kernel 7.0, llama.cpp b12723 + #32898 + graph side of 9cd1953 reverse-applied, -fa on -ctk q8_0 -ctv q8_0 -b 2048 -ub 2048, single slot. Server figures on about 20K-token prompts are approximate and not stored."
+  },
+  {
+    "source_id": "traversannan-inkling2mini-7900xt-vulkan",
+    "title": "Pushing Inkling 2 Mini from 24.8 to 90.6 tok/s on an RX 7900 XT",
+    "url": "https://traversannan.com/posts/inkling-2-mini-7900xt-vulkan-hill-climb/",
+    "author": "Travers Annan",
+    "publisher": "traversannan.com",
+    "date_published": "2026-11-23",
+    "date_accessed": "2026-12-02",
+    "source_type": "benchmark",
+    "notes": "Article dated 23 Nov 2026 (rev A.03). RX 7900 XT (gfx1100), Ryzen 5 7600, 60 GiB DDR5, Linux 7.0, 17.0 GiB VRAM cap; llama.cpp Vulkan on ggml-org/llama.cpp@cbb1c1c with PRs #32735, #32740, #32773, unslothai#395 and the author patch inkling2-vulkan-fused-waves1-5.patch (repo Trav55555/inkling-inference-opt). Author-measured copy bandwidth 615.1 GB/s median."
+  },
+  {
+    "source_id": "x-cn-siva-20261202-dgx-spark-flashnext-vllm",
+    "title": "8 review subagents in parallel on one DGX Spark: vLLM Qwen3.8-Flash-Next-FP4 decode, prefill, prefix hit and TTFT p95",
+    "url": "https://x.com/cn_siva/status/2127968289536012375",
+    "author": "cn_siva",
+    "publisher": "X",
+    "date_published": "2026-12-02",
+    "date_accessed": "2026-12-02",
+    "source_type": "post",
+    "notes": "Posted 2026-12-02T03:29:10Z, a repost of https://x.com/cn_siva/status/2127957175377023394 with the device named. Real coding-agent task, not a benchmark; figures read from the sparkDash monitor. The post does not say whether decode is per stream or total."
   }
 ]
