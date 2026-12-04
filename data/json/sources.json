@@ -2605,5 +2605,115 @@
     "date_accessed": "2026-12-03",
     "source_type": "post",
     "notes": "Posted 2026-12-03T05:35:45Z in Japanese as a reply. Same llama.cpp version on both machines (version not named), 300 generated tokens, single short request. Mac Studio M3 Ultra memory size not stated."
+  },
+  {
+    "source_id": "vllm-blog-20261204-qwen4-35b-a3b",
+    "title": "Qwen4-35B-A3B on vLLM: Day-0 Support (one B300, FP8 checkpoint, SPEED-Bench)",
+    "url": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
+    "author": "vLLM project",
+    "publisher": "vLLM Blog",
+    "date_published": "2026-12-04",
+    "date_accessed": "2026-12-04",
+    "source_type": "vendor",
+    "notes": "Engine project blog post dated December 4, 2026. Model figures (35B total, 3B active, plus 20B N-gram embeddings and a 2B MTP module; FP8 checkpoint 39.7 GB plus 20.5 GB N-gram table) come from this post. GB200 RL-rollout and uncached 8K/1K throughputs are not stored because the post does not say whether tok/s counts input tokens. Relayed on X in https://x.com/YuvrajInfer/status/2128719145223205070."
+  },
+  {
+    "source_id": "x-sgl-project-20261204-qwen4-decode",
+    "title": "SGLang: Qwen4-35B-A3B decode speed at cc=1 with RadixArk NVFP4 + DFlash2 (RTX 5090, RTX PRO 6000, DGX Spark)",
+    "url": "https://x.com/sgl_project/status/2128676813497135222",
+    "author": "sgl_project",
+    "publisher": "X",
+    "date_published": "2026-12-04",
+    "date_accessed": "2026-12-04",
+    "source_type": "post",
+    "notes": "Posted 2026-12-04T02:24:35Z by the SGLang project account. Context and prompt lengths, engine version and RTX PRO 6000 edition not stated. The 102 tok/s on an unnamed 16 GB Blackwell GPU with Paged Experts is not stored because the card is not named."
+  },
+  {
+    "source_id": "x-leowuqayxj1140-20261204-spark-qwen4-nvfp4",
+    "title": "First DGX Spark run of Qwen4-35B-A3B-NVFP4 on vLLM 0.34.0 (no MTP)",
+    "url": "https://x.com/leowuqayxj1140/status/2128701021966966904",
+    "author": "leowuqayxj1140",
+    "publisher": "X",
+    "date_published": "2026-12-04",
+    "date_accessed": "2026-12-04",
+    "source_type": "post",
+    "notes": "Posted 2026-12-04T04:00:47Z. Prompt and output lengths not stated."
+  },
+  {
+    "source_id": "x-leowuqayxj1140-20261204-spark-qwen4-nvfp4-mtp",
+    "title": "Qwen4-35B-A3B-NVFP4 on one DGX Spark with vLLM 0.34.0, MTP (3 tokens) and FP8 KV cache",
+    "url": "https://x.com/leowuqayxj1140/status/2128706084953280974",
+    "author": "leowuqayxj1140",
+    "publisher": "X",
+    "date_published": "2026-12-04",
+    "date_accessed": "2026-12-04",
+    "source_type": "post",
+    "notes": "Posted 2026-12-04T04:20:54Z, follow-up to https://x.com/leowuqayxj1140/status/2128701021966966904. The 32.2 tok/s short-decode baseline is stored once, under that first post."
+  },
+  {
+    "source_id": "x-joebradford-20261204-strix-halo-qwen4-q6k",
+    "title": "Qwen4-35B-A3B first numbers on Strix Halo (Ryzen AI Max+ 395, 128 GB), llama.cpp HIP, Q6_K",
+    "url": "https://x.com/joebradford/status/2128718958945542465",
+    "author": "joebradford",
+    "publisher": "X",
+    "date_published": "2026-12-04",
+    "date_accessed": "2026-12-04",
+    "source_type": "post",
+    "notes": "Posted 2026-12-04T05:12:04Z (the post itself is headed 3 Dec 2026). 47.5 GiB file, 64K context window, 55 GB resident, 17 s load, single stream."
+  },
+  {
+    "source_id": "x-david-hatley-20261204-3060-qwen4",
+    "title": "Qwen4-35B-A3B UD-Q4_K_M on a 12 GB RTX 3060 with stock llama.cpp: stock --fit vs tuned recipe",
+    "url": "https://x.com/david_hatley/status/2128760853080281354",
+    "author": "david_hatley",
+    "publisher": "X",
+    "date_published": "2026-12-04",
+    "date_accessed": "2026-12-04",
+    "source_type": "post",
+    "notes": "Posted 2026-12-04T07:58:32Z, thread with method details (experts in RAM, --moe-cache-cpu-share 0.95, built-in MTP drafter with 2 tokens, KV at q8_0, 131k window). The nospec prefill figure (617 at 8k) is in a reply, https://x.com/david_hatley/status/2128760866657247650, and is not stored."
+  },
+  {
+    "source_id": "x-superalesha-20261204-3090-qwen4-strata",
+    "title": "Qwen4-35B-A3B on a single 24 GB RTX 3090 with Strata (qwen4-opt branch): 256K context, native MTP, vision",
+    "url": "https://x.com/superalesha/status/2128735068805812656",
+    "author": "superalesha",
+    "publisher": "X",
+    "date_published": "2026-12-04",
+    "date_accessed": "2026-12-04",
+    "source_type": "post",
+    "notes": "Posted 2026-12-04T06:16:05Z. Strata v0.2.25 + PR #7774 on branch qwen4-opt, UD-IQ4_XS with int8 KV cache, 23,954 / 24,576 MiB used, N-gram table in RAM, vision tower on CPU. Baselines (165.6 tok/s decode, 1,638.4 prefill) are not stored because their configuration is not stated."
+  },
+  {
+    "source_id": "x-zimo41650079726-20261204-8060s-qwen4-mtp",
+    "title": "Qwen4-35B-A3B UD-Q4_K_M MTP n-max sweep on Radeon 8060S, llama.cpp b12966 Vulkan in Unsloth Studio",
+    "url": "https://x.com/Zimo41650079726/status/2128759148733178097",
+    "author": "Zimo41650079726",
+    "publisher": "X",
+    "date_published": "2026-12-04",
+    "date_accessed": "2026-12-04",
+    "source_type": "post",
+    "notes": "Posted 2026-12-04T07:51:46Z. System memory size and host device not stated."
+  },
+  {
+    "source_id": "x-chrismacfarland-20261204-2x5090-qwen4",
+    "title": "Serving Qwen4-35B-A3B on 2x RTX 5090 with vLLM (FP8 weights, NVFP4 KV cache)",
+    "url": "https://x.com/ChrisMacFarland/status/2128699497098162363",
+    "author": "ChrisMacFarland",
+    "publisher": "X",
+    "date_published": "2026-12-04",
+    "date_accessed": "2026-12-04",
+    "source_type": "post",
+    "notes": "Posted 2026-12-04T03:54:44Z. vLLM version not stated. Prefill given as approximately 20K tok/s and about 14 s for a 258K-token prompt; both approximate, not stored."
+  },
+  {
+    "source_id": "x-analogalok-20261204-4090-qwen4",
+    "title": "Qwen4-35B-A3B Q4_K_XL on a single RTX 4090 with llama.cpp, no MTP",
+    "url": "https://x.com/analogalok/status/2128716007061807409",
+    "author": "analogalok",
+    "publisher": "X",
+    "date_published": "2026-12-04",
+    "date_accessed": "2026-12-04",
+    "source_type": "post",
+    "notes": "Posted 2026-12-04T05:00:20Z. Initial run, -ngl 99 with q8_0 KV, N-gram table mmapped on host. llama.cpp build, prompt and output lengths not stated."
   }
 ]
