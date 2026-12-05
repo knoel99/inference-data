@@ -2715,5 +2715,93 @@
     "date_accessed": "2026-12-04",
     "source_type": "post",
     "notes": "Posted 2026-12-04T05:00:20Z. Initial run, -ngl 99 with q8_0 KV, N-gram table mmapped on host. llama.cpp build, prompt and output lengths not stated."
+  },
+  {
+    "source_id": "x-pugatory33-20261205-rtxpro6000-qwen4-240agents",
+    "title": "Qwen4-35B-A3B NVFP4 + MTP on one RTX PRO 6000 with vLLM: 240 concurrent agents",
+    "url": "https://x.com/Pugatory33/status/2129110490861445631",
+    "author": "Pugatory33",
+    "publisher": "X",
+    "date_published": "2026-12-05",
+    "date_accessed": "2026-12-05",
+    "source_type": "post",
+    "notes": "Posted 2026-12-05T07:07:52Z. vLLM version, prompt and output lengths not stated; 245k tokens generated in total, all 240 agents finished. RTX PRO 6000 edition not stated beyond 96GB Blackwell. Peak 12,067 tok/s is not stored."
+  },
+  {
+    "source_id": "x-weschenex1q-20261205-spark-qwen4-concurrency",
+    "title": "Qwen4-35B-A3B on one DGX Spark: SGLang (RadixArk NVFP4 + DFlash2) and llama.cpp SM121 at concurrency 2 to 16",
+    "url": "https://x.com/WescheNex1q/status/2129069574406422733",
+    "author": "WescheNex1q",
+    "publisher": "X",
+    "date_published": "2026-12-05",
+    "date_accessed": "2026-12-05",
+    "source_type": "post",
+    "notes": "Posted 2026-12-05T04:25:17Z (long post). Unique prompts, 512 output tokens, 0 errors; the table is in the post text. Prompt length and engine versions not stated."
+  },
+  {
+    "source_id": "x-jmurillocode-20261204-macmini-m6-qwen4",
+    "title": "Qwen4-35B-A3B 4-bit on a 32 GB Mac mini M6 with oMLX: decode and prefill versus context length",
+    "url": "https://x.com/jmurillocode/status/2128887052343079418",
+    "author": "jmurillocode",
+    "publisher": "X",
+    "date_published": "2026-12-04",
+    "date_accessed": "2026-12-05",
+    "source_type": "post",
+    "notes": "Posted 2026-12-04T16:20:00Z. Headline says NVFP4, credits line says mlx-community 4-bit quant and engine oMLX. 20.2 GB resident of 32 GB. Headline 58 tok/s and the TTFT range 0.4 s to 23.5 s are not stored as rows."
+  },
+  {
+    "source_id": "x-jzark-cn-20261205-m5max64-qwen4-vs-flashnext",
+    "title": "Qwen4-35B-A3B vs Qwen3.8-Flash-Next on a 64 GB Mac Studio (M5 Max), medians over 58 problems at max effort",
+    "url": "https://x.com/jzark_cn/status/2129118145671754167",
+    "author": "jzark_cn",
+    "publisher": "X",
+    "date_published": "2026-12-05",
+    "date_accessed": "2026-12-05",
+    "source_type": "post",
+    "notes": "Posted 2026-12-05T07:38:17Z. Quantization, engine and context lengths are not in the post text (a chart image was not read). Memory figures (idle 25.5 vs 46.6 GiB, peak 37.9 vs 47.9) are not columns."
+  },
+  {
+    "source_id": "x-dahoodie-20261204-2xrtxpro4500-qwen4",
+    "title": "Qwen4-35B-A3B FP8 on 2x RTX PRO 4500 Blackwell 32GB: SGLang TP=2 + DFlash2, 8-minute agent session and 487K-token prompt",
+    "url": "https://x.com/dahoodie/status/2128731059994931611",
+    "author": "dahoodie",
+    "publisher": "X",
+    "date_published": "2026-12-04",
+    "date_accessed": "2026-12-05",
+    "source_type": "post",
+    "notes": "Posted 2026-12-04T06:00:09Z. 512K context configured, fp8 KV cache, 20B n-gram table in host RAM, 1.46M prompt tokens and 75K generated tokens over 30 turns. Prefill about 13.3K tok/s is approximate and not stored. The claim that the RadixArk NVFP4 build runs 2 to 15 percent faster has no figure and is not stored."
+  },
+  {
+    "source_id": "x-casual-joker-20261203-m5max-inkling2mini-dynamo",
+    "title": "inkling-2-mini-dynamo v0.18.0 on Apple M5 Max (C++20 + Metal 4.0 NAX): prefill and decode",
+    "url": "https://x.com/casual_joker/status/2128483720805982584",
+    "author": "casual_joker",
+    "publisher": "X",
+    "date_published": "2026-12-03",
+    "date_accessed": "2026-12-05",
+    "source_type": "post",
+    "notes": "Posted 2026-12-03T13:37:19Z. Cold HTTP streamed, same machine. M5 Max memory size not stated. Maxima (4,640; 5,010) and the 379.2 to 384.6 tok/s 16-stream range are not stored."
+  },
+  {
+    "source_id": "x-soketlabs-20261205-eka1-h100",
+    "title": "EKA-1 (26.3B, hybrid attention) throughput on one H100 with vLLM at 64K generated tokens",
+    "url": "https://x.com/soketlabs/status/2129106529714581859",
+    "author": "soketlabs",
+    "publisher": "X",
+    "date_published": "2026-12-05",
+    "date_accessed": "2026-12-05",
+    "source_type": "post",
+    "notes": "Posted 2026-12-05T06:52:08Z by the model developer. Companion post https://x.com/soketlabs/status/2129106512752889907 gives the architecture. The technical report was not read. Concurrency and H100 variant not stated."
+  },
+  {
+    "source_id": "x-abhionlyone-20261205-spark-qwen4-vllm",
+    "title": "Qwen4-35B-A3B on one DGX Spark with plain vLLM: RadixArk NVFP4, MTP x3, prefill at 32k and 200k, 4 concurrent",
+    "url": "https://x.com/AbhiOnlyOne/status/2129124338125467839",
+    "author": "AbhiOnlyOne",
+    "publisher": "X",
+    "date_published": "2026-12-05",
+    "date_accessed": "2026-12-05",
+    "source_type": "post",
+    "notes": "Posted 2026-12-05T08:02:54Z, a comparison with another user recipe (https://x.com/filicroval/status/2128900989113581678). Single-stream code decode is published as about 70 tok/s (approximate, not stored). The other recipe figures quoted in the post are not stored here."
   }
 ]

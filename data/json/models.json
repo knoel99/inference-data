@@ -528,5 +528,15 @@
     "license": null,
     "source_id": "vllm-blog-20261204-qwen4-35b-a3b",
     "notes": "From the vLLM day-0 post: multimodal MoE, 35B total and 3B active, plus 20B of N-gram embeddings and a 2B MTP module (not counted in params_total_b), 40 layers (30 Gated DeltaNet + 10 Qwen Sparse Attention), 256 routed experts top-8 + 1 shared, native 1M context. License not stated in that post."
+  },
+  {
+    "model_id": "eka-1",
+    "name": "EKA-1",
+    "params_total_b": 26.3,
+    "params_active_b": 3.6,
+    "architecture": "moe",
+    "license": null,
+    "source_id": "x-soketlabs-20261205-eka1-h100",
+    "notes": "From https://x.com/soketlabs/status/2129106512752889907 (open weights, technical report): 52 layers, only 6 use attention, 26.3B parameters, about 3.6B active per token (approximate in the post). The architecture label moe is an assumption from active versus total parameters; license not stated in the post text."
   }
 ]
