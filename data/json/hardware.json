@@ -838,5 +838,20 @@
     "market_price_date": null,
     "source_id": "x-soketlabs-20261205-eka1-h100",
     "notes": "Named in the source only as 1x H100 (SXM, PCIe or NVL not stated). Specs and price were not printed, so those fields are empty. Other H100 variant ids in this table: nvidia-h100-nvl."
+  },
+  {
+    "hardware_id": "apple-mac-mini-m4-pro-64gb",
+    "name": "Apple Mac mini (M4 Pro, 64 GB)",
+    "vendor": "Apple",
+    "memory_gb": 64,
+    "bandwidth_gb_s": null,
+    "dense_bf16_fp16_tflops": null,
+    "fp4_tflops": null,
+    "tdp_w": null,
+    "launch_price_usd": null,
+    "market_price_usd": null,
+    "market_price_date": null,
+    "source_id": "x-best-privacy-ai-20261208-m4pro-qwen4-125k-engines",
+    "notes": "Named in the source as a Mac mini M4 Pro with 64 GB. Bandwidth, GPU core count, TFLOPS and price were not printed, so those fields are empty."
   }
 ]

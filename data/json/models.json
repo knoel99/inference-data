@@ -538,5 +538,15 @@
     "license": null,
     "source_id": "x-soketlabs-20261205-eka1-h100",
     "notes": "From https://x.com/soketlabs/status/2129106512752889907 (open weights, technical report): 52 layers, only 6 use attention, 26.3B parameters, about 3.6B active per token (approximate in the post). The architecture label moe is an assumption from active versus total parameters; license not stated in the post text."
+  },
+  {
+    "model_id": "minicpm5-15b-a2.5b",
+    "name": "MiniCPM5-15B-A2.5B",
+    "params_total_b": 15,
+    "params_active_b": 2.5,
+    "architecture": "moe",
+    "license": null,
+    "source_id": "x-sinbad-nft-20261207-3060-minicpm5-qwen4",
+    "notes": "Parameter counts are read from the model name in the post (15B total, 2.5B active); the post gives no other architecture detail. The architecture label moe is an assumption from active versus total parameters; license not stated."
   }
 ]
