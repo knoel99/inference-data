@@ -2803,5 +2803,93 @@
     "date_accessed": "2026-12-05",
     "source_type": "post",
     "notes": "Posted 2026-12-05T08:02:54Z, a comparison with another user recipe (https://x.com/filicroval/status/2128900989113581678). Single-stream code decode is published as about 70 tok/s (approximate, not stored). The other recipe figures quoted in the post are not stored here."
+  },
+  {
+    "source_id": "gpuwerk-20261206-qwen4-35b-a3b-dgx-spark",
+    "title": "Qwen4-35B-A3B on DGX Spark: measured on vLLM and llama.cpp",
+    "url": "https://gpuwerk.com/blog/qwen4-35b-a3b-dgx-spark/",
+    "author": "Samuel Seidel",
+    "publisher": "GPUwerk",
+    "date_published": "2026-12-06",
+    "date_accessed": "2026-12-09",
+    "source_type": "benchmark",
+    "notes": "Measured 2026-12-06 on one DGX Spark (GB10, driver 580.159.03). Mean of 2 runs, 12 prompts per run, temperature 0, 512 output tokens, no failed requests. One user is single-request decode speed; Total is output tok/s across users. The relay post https://x.com/bussyjd/status/2129989736731398621 points here. The Qwen3.6 and Qwen3.8 comparison rows of the page are not stored here. GPU power (about 40 W median under load) is not stored."
+  },
+  {
+    "source_id": "github-tonyd2wild-20261205-qwen4-dgx-spark",
+    "title": "Qwen 4 35B-A3B on One DGX Spark: FP8 and NVFP4 on vLLM, SGLang and TensorFold + DFlash2",
+    "url": "https://github.com/tonyd2wild/Qwen4-35B-A3B-DGX-Spark",
+    "author": "tonyd2wild",
+    "publisher": "GitHub",
+    "date_published": null,
+    "date_accessed": "2026-12-09",
+    "source_type": "benchmark",
+    "notes": "README with updates dated 2026-12-04 and 2026-12-05; the publication day of the original day-0 write-up (benchmarked 2026-12-03) is not printed in the page text, so date_published is empty. Same Spark and client for every tier (bench/ab_bench.py): 512-token outputs, thinking off, 3 single-stream runs, one 4-stream run, and a cold prompt of about 9K tokens. Only the five tiers of the Pick a profile table are stored here; the TensorFold tiers and the later fast-plus and head profiles were not stored. The README is long and was read in part (first part of the page)."
+  },
+  {
+    "source_id": "x-niklaslenz-ai-20261207-qwen4-5060ti-vs-spark-basalt",
+    "title": "Qwen4-35B-A3B NVFP4 on Basalt: RTX 5060 Ti 16 GB versus one DGX Spark, decode, prefill and first token up to 128K",
+    "url": "https://x.com/niklaslenz_ai/status/2129938983291392061",
+    "author": "niklaslenz_ai",
+    "publisher": "X",
+    "date_published": "2026-12-07",
+    "date_accessed": "2026-12-09",
+    "source_type": "post",
+    "notes": "Posted 2026-12-07T14:00:00Z. Both on the public Basalt recipe, 1 request, thinking off, prompt about 1.3K tokens for decode, median of 3 runs for prefill and first token (4 for 16K and longer). The 5060 Ti runs DFlash2 drafts with 1 slot and part of the model stays outside the card; the Spark runs DFlash2 with 8 slots and a 2,200 MHz clock limit. Measured on a Lenovo ThinkStation PGX (a DGX Spark). The 128K setting uses MTP drafts on the 5060 Ti and 1 slot on both. Quality scores and prices in the post are not stored; the post text was read up to its end of the price paragraph only."
+  },
+  {
+    "source_id": "x-flaviusburca-20261208-5090-qwen4-surogate",
+    "title": "Qwen4-35B-A3B NVFP4 on one RTX 5090 with Surogate: single-request, eight-request and prefill speed",
+    "url": "https://x.com/flaviusburca/status/2130294706928050620",
+    "author": "flaviusburca",
+    "publisher": "X",
+    "date_published": "2026-12-08",
+    "date_accessed": "2026-12-09",
+    "source_type": "post",
+    "notes": "Posted 2026-12-08T13:33:31Z. States these are the Surogate authors own measurements, not a comparison with vLLM or llama.cpp. Verified on surogate main at 0df48ae2; release notes 1.5.18 are linked but the exact engine version is not stated, so engine_version is empty."
+  },
+  {
+    "source_id": "x-sinbad-nft-20261207-3060-minicpm5-qwen4",
+    "title": "MiniCPM5-15B-A2.5B on one RTX 3060 12 GB versus Qwen4-35B-A3B on two RTX 3060 (thread part 3/)",
+    "url": "https://x.com/Sinbad_NFT/status/2129863652753002880",
+    "author": "Sinbad_NFT",
+    "publisher": "X",
+    "date_published": "2026-12-07",
+    "date_accessed": "2026-12-09",
+    "source_type": "post",
+    "notes": "Posted 2026-12-07T09:00:40Z, part 3 of a thread; the earlier parts were not read. The single-card MiniCPM5 run is llama.cpp b12977 on one 12 GB RTX 3060 at 79 W. The 2x RTX 3060 Qwen4 UD-IQ4_XS setup is described only as our 2-GPU setup, so its engine is not stored. The 7.9x and 14.7x ratios are not stored."
+  },
+  {
+    "source_id": "x-best-privacy-ai-20261208-m4pro-qwen4-125k-engines",
+    "title": "Qwen4-35B-A3B 4-bit on four Mac engines with a 125K-token prompt (Mac mini M4 Pro, 64 GB)",
+    "url": "https://x.com/best_privacy_ai/status/2130333654257729662",
+    "author": "best_privacy_ai",
+    "publisher": "X",
+    "date_published": "2026-12-08",
+    "date_accessed": "2026-12-09",
+    "source_type": "post",
+    "notes": "Posted 2026-12-08T16:08:17Z (long post, read to its fifth point). 125K-token prompt in a 131K context, thinking off, two turns per run, one engine loaded at a time; the figures are reading the prompt and writing the answer in tokens per second. The oMLX figure needs its memory guard off (67.7 GB in use on a 64 GB Mac). mlx-swift-lm is the authors own Qwen4 port. The comparison figures for Qwen3.5-35B-A3B are not stored."
+  },
+  {
+    "source_id": "x-sagittary73-20261208-r9700-qwen4-1m",
+    "title": "Qwen4-35B-A3B at 1M context on a single AMD Radeon AI PRO R9700 with llama.cpp Vulkan",
+    "url": "https://x.com/Sagittary73/status/2130295264401399935",
+    "author": "Sagittary73",
+    "publisher": "X",
+    "date_published": "2026-12-08",
+    "date_accessed": "2026-12-09",
+    "source_type": "post",
+    "notes": "Posted 2026-12-08T13:35:44Z as a reply to @jimsgarage_. Custom imatrix MoE mix of about 14.3 GiB, KV cache q4_0 for K and V, native MTP with 2 draft tokens plus n-gram, 1 slot. The prefill figures are approximate (about 1,700 tok/s at short context, about 370 tok/s at 1M) and are not stored."
+  },
+  {
+    "source_id": "x-bhcc2025-20261207-5060ti-vs-spark-ferrite-qwen4",
+    "title": "Ferrite v0.12.2: Qwen4-35B-A3B NVFP4 on RTX 5060 Ti 16 GB (+ EPYC CPU) versus DGX Spark",
+    "url": "https://x.com/BHCC2025/status/2130048670360076322",
+    "author": "BHCC2025",
+    "publisher": "X",
+    "date_published": "2026-12-07",
+    "date_accessed": "2026-12-09",
+    "source_type": "post",
+    "notes": "Posted 2026-12-07T21:15:52Z. Same Ferrite v0.12.2 build, model and prompts on both, drafting on. The 5060 Ti is paired with an EPYC CPU."
   }
 ]
