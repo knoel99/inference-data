@@ -2891,5 +2891,38 @@
     "date_accessed": "2026-12-09",
     "source_type": "post",
     "notes": "Posted 2026-12-07T21:15:52Z. Same Ferrite v0.12.2 build, model and prompts on both, drafting on. The 5060 Ti is paired with an EPYC CPU."
+  },
+  {
+    "source_id": "x-jrbai-20261210-glm53-flash-spark",
+    "title": "GLM 5.3 Flash (321B, 2.5-bit EXL3, 99 GiB) on one DGX Spark: decode, 2 streams and prefill",
+    "url": "https://x.com/JRB_AI/status/2130928000485208465",
+    "author": "JRB_AI",
+    "publisher": "X",
+    "date_published": "2026-12-10",
+    "date_accessed": "2026-12-10",
+    "source_type": "post",
+    "notes": "Main post of a thread; created_at of the reply is 2026-12-10T07:30:00Z (the main post itself carries no created_at in the API output used here). Figures read from the post text and the attached card (speed section). One DGX Spark, Mia AI Lab 2.5-bit EXL3 build run on TensorFold with the Inco AI DFlash2 drafter (1.2B, 4-bit, 8 tokens guessed per round), sampled at temperature 0.7. The author reports that the numbers reproduce Mia AI Lab recipe on his Spark. Per the follow-up reply (status 2130928001231794360): prose decode with thinking on is the sparkDash benchmark (400 tokens, median of 3), code is with thinking off, prefill uses new prompts of 4K to 32K tokens with nothing cached. Mia AI Lab figures quoted for 3 and 4 streams (72.5 and 74.5 tok/s) are the other tester measurement and are not stored. The 75-task quality scores are not stored."
+  },
+  {
+    "source_id": "x-vincechan06-20261210-splash180-m5ultra-qwen4",
+    "title": "Splash v1.8.0 on Mac Studio M5 Ultra 96 GB, Qwen4-35B-A3B 8-bit MLX with DFlash2: code decode and 4 lanes",
+    "url": "https://x.com/vincechan06/status/2130876609842577491",
+    "author": "vincechan06",
+    "publisher": "X",
+    "date_published": "2026-12-10",
+    "date_accessed": "2026-12-10",
+    "source_type": "post",
+    "notes": "Posted 2026-12-10T04:05:48Z. Text of the post only: the attached image was not read. Benchmark of Splash v1.8.0 (Inco AI engine) with an updated DFlash2 draft. Prompt and output lengths, context and thinking mode are not printed. The 409 peak, the relative figures (16-client TTFT -12.5 percent, peak RAM -5.7 GB with nvfp4 KV) are not stored as absolute values."
+  },
+  {
+    "source_id": "github-armen181-20261210-strata-ps5-qwen4",
+    "title": "Strata on the PS5: Qwen4-35B-A3B with a 256K context (README and test guide)",
+    "url": "https://github.com/armen181/strata-ps5",
+    "author": "armen181",
+    "publisher": "GitHub",
+    "date_published": null,
+    "date_accessed": "2026-12-10",
+    "source_type": "benchmark",
+    "notes": "README and docs/08-tests.md read on 2026-12-10; the publication day is not printed (measurements are dated 10 Dec 2026), so date_published is empty. The same figures are announced in https://x.com/Armen181/status/2130924350228287723 (relay, not stored as a source). One PS5 (36 GPU compute units, 14.4 GiB RAM visible to Linux, 1 TB M.2 SSD) running Linux, Strata v0.2.29 with a patch for the gfx1013 GPU; experts are tiered across GPU memory, page-locked RAM and the SSD. Exact figures stored are from section 8.4 (two runs of the validate.sh sequence) and 8.2; the README approximations (about 75, 60, 67 tok/s; 600-640 tok/s for 8K) are not stored. Quality figures (top-1 agreement, KL) are not stored."
   }
 ]
