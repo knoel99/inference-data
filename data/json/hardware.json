@@ -853,5 +853,20 @@
     "market_price_date": null,
     "source_id": "x-best-privacy-ai-20261208-m4pro-qwen4-125k-engines",
     "notes": "Named in the source as a Mac mini M4 Pro with 64 GB. Bandwidth, GPU core count, TFLOPS and price were not printed, so those fields are empty."
+  },
+  {
+    "hardware_id": "sony-playstation-5-linux",
+    "name": "Sony PlayStation 5 running Linux (standard model, 36 GPU compute units, gfx1013)",
+    "vendor": "Sony",
+    "memory_gb": null,
+    "bandwidth_gb_s": null,
+    "dense_bf16_fp16_tflops": null,
+    "fp4_tflops": null,
+    "tdp_w": null,
+    "launch_price_usd": null,
+    "market_price_usd": null,
+    "market_price_date": null,
+    "source_id": "github-armen181-20261210-strata-ps5-qwen4",
+    "notes": "Named by the strata-ps5 README: 14.4 GiB of RAM visible to Linux, 36 GPU compute units, 1 TB M.2 SSD used for expert paging. memory_gb is empty because only the Linux-visible 14.4 GiB is printed; bandwidth, TFLOPS, power and price are not given."
   }
 ]
