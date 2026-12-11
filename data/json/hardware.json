@@ -868,5 +868,35 @@
     "market_price_date": null,
     "source_id": "github-armen181-20261210-strata-ps5-qwen4",
     "notes": "Named by the strata-ps5 README: 14.4 GiB of RAM visible to Linux, 36 GPU compute units, 1 TB M.2 SSD used for expert paging. memory_gb is empty because only the Linux-visible 14.4 GiB is printed; bandwidth, TFLOPS, power and price are not given."
+  },
+  {
+    "hardware_id": "nvidia-rtx-3080-ti",
+    "name": "NVIDIA GeForce RTX 3080 Ti (12 GB)",
+    "vendor": "NVIDIA",
+    "memory_gb": 12,
+    "bandwidth_gb_s": null,
+    "dense_bf16_fp16_tflops": null,
+    "fp4_tflops": null,
+    "tdp_w": null,
+    "launch_price_usd": null,
+    "market_price_usd": null,
+    "market_price_date": null,
+    "source_id": "x-writerabu-20261211-3080ti-strata-qwen4-dflash2",
+    "notes": "Named in the writerabu post as RTX 3080 Ti 12 GB, PCIe Gen4 x16 in a related post. Bandwidth, TFLOPS, TDP and price are not given in the source and were not filled from a spec page."
+  },
+  {
+    "hardware_id": "nvidia-rtx-pro-6000-plus-4x-cmp-170hx",
+    "name": "Workstation with 1x NVIDIA RTX PRO 6000 (96 GB) and 4x NVIDIA CMP 170HX (64 GB each), pipeline parallel",
+    "vendor": "NVIDIA",
+    "memory_gb": 352,
+    "bandwidth_gb_s": null,
+    "dense_bf16_fp16_tflops": null,
+    "fp4_tflops": null,
+    "tdp_w": null,
+    "launch_price_usd": null,
+    "market_price_usd": null,
+    "market_price_date": null,
+    "source_id": "x-mlearning1998-20261209-deepseekv41flash-pro6000-4xcmp170hx",
+    "notes": "Mixed-GPU pool of 352 GB printed in the source (96 GB Blackwell plus 4x 64 GB GA100), about 1.6 GB/s PCIe between cards, no NVLink. Stored as one machine with hw_count 1. Bandwidth, TFLOPS, TDP and price are not given."
   }
 ]
