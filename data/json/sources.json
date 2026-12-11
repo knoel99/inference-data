@@ -2924,5 +2924,71 @@
     "date_accessed": "2026-12-10",
     "source_type": "benchmark",
     "notes": "README and docs/08-tests.md read on 2026-12-10; the publication day is not printed (measurements are dated 10 Dec 2026), so date_published is empty. The same figures are announced in https://x.com/Armen181/status/2130924350228287723 (relay, not stored as a source). One PS5 (36 GPU compute units, 14.4 GiB RAM visible to Linux, 1 TB M.2 SSD) running Linux, Strata v0.2.29 with a patch for the gfx1013 GPU; experts are tiered across GPU memory, page-locked RAM and the SSD. Exact figures stored are from section 8.4 (two runs of the validate.sh sequence) and 8.2; the README approximations (about 75, 60, 67 tok/s; 600-640 tok/s for 8K) are not stored. Quality figures (top-1 agreement, KL) are not stored."
+  },
+  {
+    "source_id": "x-robertjala-20261210-aldrise-v592-spark-qwen4",
+    "title": "ALDRISE Engine V5.9.2 for Qwen4-35B-A3B on one DGX Spark: 32K cold prefill above 10,000 tok/s, NVMe cache restore and decode",
+    "url": "https://x.com/RobertJALA/status/2130958017763942605",
+    "author": "RobertJALA",
+    "publisher": "X",
+    "date_published": "2026-12-10",
+    "date_accessed": "2026-12-11",
+    "source_type": "post",
+    "notes": "Posted 2026-12-10T09:29:17Z by the engine author (long post, full text read). One NVIDIA DGX Spark (GB10, 273 GB/s), ALDRISE Engine V5.9.2 (Apache-2.0): custom CUDA 13 sm_121a kernels, NVFP4 PF128_MXF4 MoE prefill disaggregated from decode on 3.25-bpw Hadamard-64 QTIP weights. Only figures printed in the post text are stored. Where the attached card differs slightly from the text (for example 10,113 on the card against 10,112.5 in the text) the text is used. The speculative decoding method behind the decode figures is not named in the post, so spec_decoding is empty. Not stored: the 8K to 262K cold prefill range (9,364 to 10,113 in the text, 9,375 to 10,113 on the card, inconsistent), 17 to 19 ms in-VRAM prefix replay, high-overlap repo edits 1,539 to 1,847 tok/s (a range), 14.9 ms count_tokens latency, ΔNLL values. The author states a quality regression in 5.9.2 is being fixed for 5.9.3 (reply of 2026-12-11)."
+  },
+  {
+    "source_id": "x-xbtoshi-20261211-aldrise-v592-soak-spark-qwen4",
+    "title": "ALDRISE V5.9.2 on one DGX Spark: 8.5-hour overnight soak with live coding agents, and a 4-engine comparison on Qwen4-35B-A3B",
+    "url": "https://x.com/XBToshi/status/2131284275928695130",
+    "author": "XBToshi",
+    "publisher": "X",
+    "date_published": "2026-12-11",
+    "date_accessed": "2026-12-11",
+    "source_type": "post",
+    "notes": "Posted 2026-12-11T07:05:43Z (long post read in full, plus its two attached images: a 4-engine chart and a live dashboard). Third-party soak of ALDRISE V5.9.2 (Qwen4-35B-A3B QTIP + disaggregated NVFP4 prefill, 1M context, MAX_BATCH=1) on Spark-1, replacing TensorFold FP8: 4,149 live coding-agent requests, 364.5M prompt tokens, 0 errors, about 64 W (approximate, power_w left empty). The chart compares four engines on the same 22-task suite (spark-eval, T=0.6, Thinking ON) on a 128 GB DGX Spark; its single-stream interactive decode and 25K cold prefill bars are stored. Not stored: other chart groups, the 22-task quality scores, the 387.5 tok/s dashboard reading (a live gauge on 1 request, no workload stated) and the earlier Hibana post of 2026-12-07 (outside the 48 h window)."
+  },
+  {
+    "source_id": "x-dank0296-20261210-glm53flash-exl3-266bpw-spark",
+    "title": "GLM-5.3-Flash at 2.66 bpw EXL3 (321B, 104 GB) on one DGX Spark: TTFT, prefill and decode from 8K to 261K context",
+    "url": "https://x.com/dank0296/status/2131041769248735261",
+    "author": "dank0296",
+    "publisher": "X",
+    "date_published": "2026-12-10",
+    "date_accessed": "2026-12-11",
+    "source_type": "post",
+    "notes": "Posted 2026-12-10T15:02:05Z (long post and its card read). One DGX Spark (121 GB unified), ExLlamaV3 1.7.0 per the card, single stream, full 262,144-token context. Built from the 328 GB FP8 source with -b 2.6 -hb 6 -mb 4 -hq 2 in 24.4 h. Context labels (8.2k, 32.9k, 127k, 261k) are printed rounded, so context_tokens and input_tokens are empty. KV at 127K is 0.32 GB (34 of 45 layers are linear attention). Not stored: GSM8K 92.0 percent (n=200), load time 60 s. A reply of the same author quotes 968 tok/s at 8K, which contradicts the card (665 at 8.2k and 970 at 32.9k); the card values are stored."
+  },
+  {
+    "source_id": "x-writerabu-20261211-3080ti-strata-qwen4-dflash2",
+    "title": "Qwen4-35B-A3B IQ2_S on a single RTX 3080 Ti 12 GB with Strata and compact DFlash 2: short and long decode, prefill and TTFT",
+    "url": "https://x.com/writerabu/status/2131267964276228420",
+    "author": "writerabu",
+    "publisher": "X",
+    "date_published": "2026-12-11",
+    "date_accessed": "2026-12-11",
+    "source_type": "post",
+    "notes": "Posted 2026-12-11T06:00:54Z (long post read in full). RTX 3080 Ti 12 GB, Ryzen 5 3600, 16 GB RAM, Linux. Strata (upstream) with a compact DFlash 2 draft, median of 3 trials, flags --resident-experts --expert-cache auto --kv int8 --max-context 32768 --prefill 2048. The author states this is not a controlled engine comparison. Not stored: the earlier llama.cpp figure of 21.9 tok/s on the long-prompt workload (different configuration, not a matched run), minimum available RAM. The same account posted 2026-12-10 a GPU Unlock A/B on the same card with differently configured runs, not stored."
+  },
+  {
+    "source_id": "x-mlearning1998-20261209-deepseekv41flash-pro6000-4xcmp170hx",
+    "title": "DeepSeek-V4.1-Flash on one RTX PRO 6000 plus four CMP 170HX: 128K cold prefill, 1M TTFT and 8-agent production decode",
+    "url": "https://x.com/MLearning1998/status/2130686299921428933",
+    "author": "MLearning1998",
+    "publisher": "X",
+    "date_published": "2026-12-09",
+    "date_accessed": "2026-12-11",
+    "source_type": "post",
+    "notes": "Posted 2026-12-09T15:29:34Z (long post read in full; the 6-minute video and the linked write-up were not read). One workstation with 1x RTX PRO 6000 (96 GB) and 4x CMP 170HX (64 GB each, GA100, about 1.6 GB/s PCIe between cards, no NVLink), a custom 5-stage pipeline-parallel vLLM 0.34 build, 1M context, vision on, 5.7M-token KV pool plus a host RAM tier. Quantization is not stated in the post. Production figures are the author own: 8 coding agents (average 186K input tokens per request), 25B input tokens per week at 97.8 percent prefix-cache hit. Not stored: GPQA Diamond 93.4, throughput history, 30,512 requests on the busiest day."
+  },
+  {
+    "source_id": "x-dotech-20261211-rtx5090-qwen4-vs-ornith-flint-qwen38",
+    "title": "RTX 5090 local LLM benchmark, Qwen4-35B-A3B vs Ornith 1.5 35B-A3B, Flint and Qwen3.8-27B: decode at 8K and 192K, prefill at 192K (llama.cpp)",
+    "url": "https://x.com/dotech/status/2131293591259815938",
+    "author": "dotech",
+    "publisher": "X",
+    "date_published": "2026-12-11",
+    "date_accessed": "2026-12-11",
+    "source_type": "post",
+    "notes": "Posted 2026-12-11T07:42:44Z (long post read in full; the six chart images were not read). RTX 5090 32 GB, Ryzen 9 9950X3D, 32 GB RAM, llama.cpp, Q4_K_M GGUF (lmstudio-community for Qwen4), FP16 KV, flash attention on, thinking off, MTP not used, 1 warm-up plus 3 speed runs. llama.cpp b13144 for Qwen4 and b12017 for the others (the author states engine versions differ). Qwen4 weights: 19.7 GiB on GPU plus 13.4 GiB N-gram embedding table kept on the host; KV cache 25 KiB per token. The Qwen3.8 row is the plain Q4_K_M, as the setup lists Q4_K_M except for the UD variant. Context labels (8K, 192K) are printed rounded, so context_tokens is empty. Not stored: the estimated TTFT at 192K (the author marks it as an estimate), the Flint 39.8B-A2.5B figures (no model row), RULER and retrieval accuracy."
   }
 ]
