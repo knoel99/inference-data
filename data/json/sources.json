@@ -2990,5 +2990,60 @@
     "date_accessed": "2026-12-11",
     "source_type": "post",
     "notes": "Posted 2026-12-11T07:42:44Z (long post read in full; the six chart images were not read). RTX 5090 32 GB, Ryzen 9 9950X3D, 32 GB RAM, llama.cpp, Q4_K_M GGUF (lmstudio-community for Qwen4), FP16 KV, flash attention on, thinking off, MTP not used, 1 warm-up plus 3 speed runs. llama.cpp b13144 for Qwen4 and b12017 for the others (the author states engine versions differ). Qwen4 weights: 19.7 GiB on GPU plus 13.4 GiB N-gram embedding table kept on the host; KV cache 25 KiB per token. The Qwen3.8 row is the plain Q4_K_M, as the setup lists Q4_K_M except for the UD variant. Context labels (8K, 192K) are printed rounded, so context_tokens is empty. Not stored: the estimated TTFT at 192K (the author marks it as an estimate), the Flint 39.8B-A2.5B figures (no model row), RULER and retrieval accuracy."
+  },
+  {
+    "source_id": "x-jayleaton-20261211-m5ultra-tensorfold-rc9-qwen4",
+    "title": "TensorFold Metal RC9 on a base M5 Ultra (96 GB): Qwen4-35B-A3B decode, cold prefill, concurrency and long-context needle TTFT",
+    "url": "https://x.com/jayleaton/status/2131380987238257146",
+    "author": "jayleaton",
+    "publisher": "X",
+    "date_published": "2026-12-11",
+    "date_accessed": "2026-12-12",
+    "source_type": "post",
+    "notes": "Posted 2026-12-11T13:30:01Z (long post read in full; the attached image was not read). Base 64-core M5 Ultra with 96 GB and 819 GB/s as the author states (the repo hardware row carries 1.2 TB/s from the Apple spec page; the author figure is not copied). TensorFold Metal RC9, Qwen4-35B-A3B. The quantization of the Auto and concurrency rows is not stated, so quantization is empty there. Only figures printed in the text are stored; peak values, RC6 comparison values, KL 0.02355, top-1 95.54 percent and the 564 contract tests are in notes or left out. Needle TTFT rows keep the printed K labels as notes because the labels are rounded."
+  },
+  {
+    "source_id": "x-beast-llama-20261210-beastllama-v2-2xspark-dsv41flash",
+    "title": "BeastLlama v2 on 2x NVIDIA DGX Spark: DeepSeek-V4.1-Flash 552B MoE lab peaks, multi-stream decode and 32K prefill",
+    "url": "https://x.com/Beast_Llama_/status/2131161329088024819",
+    "author": "Beast_Llama_",
+    "publisher": "X",
+    "date_published": "2026-12-10",
+    "date_accessed": "2026-12-12",
+    "source_type": "post",
+    "notes": "Posted 2026-12-10T22:57:10Z by the engine author (thread 1/4, first post read in full; the rest of the thread was not read). Lab peaks, greedy temp=0, on two DGX Spark linked as one cluster. Only the 32K prefill row is stored. Not stored: the decode figures (164.1 tok/s at C1 code/JSON, 284.3 at C4, 300.1 at C8) because the author prints them as 1,272 GB/s effective bandwidth, above the 546 GB/s that two 273 GB/s Sparks can read, which means each token read is not one pass over the active weights (speculation or similar, not named in the post); also not stored: the 83.4 to 96.4 prose range, the 972K needle row (metric not labelled), the ReceiptBench C1/C4/C8 values (unit not labelled) and the vision row."
+  },
+  {
+    "source_id": "x-sudoingx-20261211-strixhalo-vulkan-kernels-qwen4-q8",
+    "title": "llama.cpp Vulkan backend with new kernels and fusions on Strix Halo 128 GB: Qwen4-35B-A3B Q8_0 decode from a short chat to 1M tokens deep, before and after",
+    "url": "https://x.com/sudoingX/status/2131384991431192674",
+    "author": "sudoingX",
+    "publisher": "X",
+    "date_published": "2026-12-11",
+    "date_accessed": "2026-12-12",
+    "source_type": "post",
+    "notes": "Posted 2026-12-11T13:45:55Z (post text read in full; the attached image and the quoted post were not read). Framework Desktop 128 GB with a Strix Halo APU, llama.cpp Vulkan backend modified by the author (new kernels and fusions), Qwen4-35B-A3B Q8_0, the whole 1M window on the GPU. The before column is the stock backend. n-max 4 verifies 5 tokens at a time and changes a near-tie word in some answers; n-max 3 keeps every answer word for word. Not stored: the 1M first-token line (53.5 tok/s before, 28.7 min after: units differ and the two are not comparable as printed) and the 83 to 93 tok/s range for n-max 3 at depth."
+  },
+  {
+    "source_id": "x-kireistudios-20261210-strixhalo-hip-engine-qwen4",
+    "title": "Native HIP/ROCm inference engine for Strix Halo: Qwen4-35B-A3B rot_lut4+6 with DFlash2, 256-token C1 decode on code, JSON and prose",
+    "url": "https://x.com/KireiStudios/status/2131165846038859789",
+    "author": "KireiStudios",
+    "publisher": "X",
+    "date_published": "2026-12-10",
+    "date_accessed": "2026-12-12",
+    "source_type": "post",
+    "notes": "Posted 2026-12-10T23:15:07Z (long post read in full; the six images were not read). Open-source native HIP/ROCm engine for AMD Strix Halo (gfx1151) from the author lab, name not stated in the post. Qwen4-35B-A3B rot_lut4+6 (4-bit routed experts, 6-bit dense layers and LM head) with DFlash2, 256-token C1 tests, greedy outputs match 256 of 256 tokens. Not stored: the before values (34 to 44.5 tok/s code, about 40 JSON, about 44.5 prose, ranges and approximations), the 261 to 275 tok/s HTTP range, and the 243 to 247 tok/s C8 aggregate (range, and the author says it is not fully validated)."
+  },
+  {
+    "source_id": "x-tlpinney-20261212-runbare-nemotron3-super-nvfp4",
+    "title": "runbare: Nemotron-3 Super 120B-A12B NVFP4 on DGX Spark and one RTX PRO 6000, single stream with MTP and batched decode",
+    "url": "https://x.com/tlpinney/status/2131623710335406246",
+    "author": "tlpinney",
+    "publisher": "X",
+    "date_published": "2026-12-12",
+    "date_accessed": "2026-12-12",
+    "source_type": "post",
+    "notes": "Posted 2026-12-12T05:34:30Z (post text read in full; a near-identical repost of 05:48Z exists and is not cited). runbare binary, 7 s boot, 64.6 GiB VRAM. The post prints B=1 with MTP and B=32 or B=64 aggregate tok/s. The p99 97 ms next to the PRO 6000 B=64 figure has no stated metric and is not stored. Context, prompt and output lengths are not stated."
   }
 ]
